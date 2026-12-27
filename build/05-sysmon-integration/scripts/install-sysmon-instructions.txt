@@ -1,0 +1,13 @@
+Running the script
+1. Save it as install-sysmon.ps1 inside your Windows VM.
+2. Open PowerShell using Run as administrator.
+3. Navigate to the directory containing the script.
+4. Execute:
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\install-sysmon.ps1
+
+After successful installation
+Run these commands to verify it manually:
+
+Get-Service Sysmon64
+Get-WinEvent -LogName "Microsoft-Windows-Sysmon/Operational" -MaxEvents 10
