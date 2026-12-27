@@ -29,9 +29,8 @@ icacls ".\soc-wazuh-key.pem" /grant:r "$($env:USERNAME):(R)"
 ssh -i "soc-wazuh-key.pem" ubuntu@<EC2_PUBLIC_DNS>
 
 ```
-
-
 *(Linux/macOS equivalent: `chmod 400 soc-wazuh-key.pem`)*
+
 4. **Verify Specs:** Run `neofetch` to confirm OS, kernel, CPU, and RAM.
 5. **Deploy TheHive:** Launch the `theHive` instance reusing `soc-lab-sg` ( I should have used a separate one, but now its too late).
 
