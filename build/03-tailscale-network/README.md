@@ -56,6 +56,8 @@ MagicDNS provides hostname-based access to lab services, eliminating the need to
 
 - **Shuffle SaaS Connectivity:** Since Shuffle SaaS operates outside the private tailnet, temporary AWS security group rules allow it to communicate with TheHive and the Wazuh API. Self-hosting Shuffle within the tailnet is planned as a future improvement.
 
+- **Active Response**: The endpoint quarantine script references the Wazuh Manager's Tailscale IP directly. Any change to this address requires updating the script.
+
 - **Network Security:** Tailscale provides private connectivity between lab components without requiring management services to be exposed directly to the public internet.
 
 ## References
