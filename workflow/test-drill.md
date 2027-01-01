@@ -221,5 +221,4 @@ Outbound traffic changed from `Allow` to `Block` across all three firewall profi
 </details>
 
 ## YouTube Demonstration
-
-*Coming soon.*
+[![SOC Automation Lab Demo](https://img.youtube.com/vi/aNLDd3fAlGY/maxresdefault.jpg)](https://www.youtube.com/watch?v=aNLDd3fAlGY)

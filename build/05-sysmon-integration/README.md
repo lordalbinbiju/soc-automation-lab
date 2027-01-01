@@ -111,6 +111,36 @@ Restart-Service WazuhSvc
 - **Detection Coverage:** Sysmon provides additional process and file telemetry that supports custom detection rules and subsequent VirusTotal enrichment.
 - **Test Scope:** The PowerShell command is a controlled telemetry verification test, not an attack simulation.
 
+## Important Sysmon Event IDs (Must Know)
+
+### High Priority
+
+- **Event ID 1 → Process Creation**
+  - Detect malware, scripts, and suspicious tools.
+
+- **Event ID 3 → Network Connection**
+  - Detect outbound C2 connections and data exfiltration.
+
+- **Event ID 7 → Image Loaded**
+  - Detect DLL injection and malicious libraries.
+
+- **Event ID 11 → File Created**
+  - Detect dropped malware files.
+
+- **Event ID 13 → Registry Modified**
+  - Detect persistence mechanisms (e.g., startup entries).
+
+### Medium Priority
+
+- **Event ID 8 → CreateRemoteThread**
+  - Detect process injection.
+
+- **Event ID 10 → Process Access**
+  - Detect suspicious process access, including credential dumping (e.g., Mimikatz).
+
+- **Event ID 22 → DNS Query**
+  - Detect queries to suspicious domains.
+
 ## References
 
 - [Microsoft Sysinternals – Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon)

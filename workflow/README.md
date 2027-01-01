@@ -92,4 +92,4 @@ See [`test-drill.md`](test-drill.md) for the step-by-step Mimikatz validation dr
 
 ## YouTube Demonstration
 
-`[YouTube Demonstration - Coming Soon]`
+[![SOC Automation Lab Demo](https://img.youtube.com/vi/aNLDd3fAlGY/maxresdefault.jpg)](https://www.youtube.com/watch?v=aNLDd3fAlGY)
